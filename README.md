@@ -27,7 +27,7 @@
 ### 1. Clone o repositório e instale as dependências
 
 ```bash
-git clone https://github.com/SEU-USUARIO/StudiosGUIB-Youtube-MCP.git
+git clone https://github.com/studiosguib/StudiosGUIB-Youtube-MCP.git
 cd StudiosGUIB-Youtube-MCP
 pip install -r requirements.txt
 ```
